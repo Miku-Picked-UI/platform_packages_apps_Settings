@@ -227,6 +227,7 @@ import com.miku.exsettings.fragments.SmartPixels;
 import com.miku.exsettings.fragments.PickedClockStyles;
 import com.miku.exsettings.fragments.PickedCutoutApps;
 import com.miku.exsettings.fragments.PickedFeatures;
+import com.miku.exsettings.fragments.PickedGlassTabApps;
 import com.miku.exsettings.fragments.PickedScreenshotTester;
 import com.miku.exsettings.fragments.PickedSleepMode;
 import com.miku.exsettings.fragments.PickedThanks;
@@ -427,6 +428,7 @@ public class SettingsGateway {
             PickedSleepMode.class.getName(),
             PickedScreenshotTester.class.getName(),
             PickedCutoutApps.class.getName(),
+            PickedGlassTabApps.class.getName(),
             PickedThanks.class.getName(),
             PickedClockStyles.class.getName(),
             PickedUdfpsIcons.class.getName(),
